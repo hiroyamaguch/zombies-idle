@@ -1,0 +1,8 @@
+# Chaves e variáveis locais: nunca vão para o repositório.
+.env
+.env.*
+
+# Cópias de trabalho dos agentes do Claude Code.
+.claude/worktrees/
+
+.DS_Store
